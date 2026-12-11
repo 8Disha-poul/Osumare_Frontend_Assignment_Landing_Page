@@ -1,5 +1,5 @@
 # Osumare Landing Page Design
-- This project is about building the landing page of Osumare website Figna design using HTML and CSS.
+- This project is about building the landing page of Osumare website figna design using HTML and CSS.
 
 ## Files
 - `index.html` — page structure
@@ -7,8 +7,8 @@
 - `images/` — images exported from the Figma Design
 
 ## Contents
-- navbar
-- hero section
+- Navbar
+- Hero section
 - Real Estate-Focused Digital Mastery section
 - Media Query for tablet and mobile
 
@@ -18,4 +18,4 @@
 3. Resize the browser to test desktop, tablet, and mobile layouts.
 
 ## Testing
-Tested on Chrome and Edge Browser.
+Tested on Chrome and Microsoft Edge Browser.
