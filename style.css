@@ -1,0 +1,282 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    color: #071629;
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+.navbar {
+    margin-top: 5px;
+    height: 68px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+    
+}
+
+.contact-button {
+    border: 1px solid #526071;
+    border-radius: 25px;
+    padding: 9px 22px;
+    color: #071629;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.contact-button:hover {
+    background-color: #071629;
+    color: white;
+}
+
+.hero {
+    min-height: 510px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    background: linear-gradient(to right, #ffffff, #f0f7ff);
+}
+
+.hero-content {
+    padding-top: 58px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 36px;
+    line-height: 1.35;
+    font-weight: 500;
+}
+
+.hero h1 span {
+    color: #087cff;
+    font-weight: bold;
+}
+
+.hero-content p {
+    color: #454b53;
+    font-size: 15px;
+    margin-top: 13px;
+    margin-bottom: 20px;
+}
+
+.started-button {
+    display: inline-block;
+    width: 205px;
+    padding: 12px 20px;
+    border-radius: 25px;
+    background-color: #087cff;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.started-button:hover {
+    background-color: #0066dc;
+}
+
+.main-img {
+    display: block;
+    width: 480px;
+    height: 255px;
+    object-fit: contain;
+    margin: 28px auto 0;
+}
+
+.mastery {
+    width: 88%;
+    margin: 0 auto;
+    padding-top: 42px;
+    padding-bottom: 70px;
+}
+
+.mastery h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 35px;
+}
+
+.mastery-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.mastery-image {
+    width: 45%;
+}
+
+.mastery-image img {
+    width: 100%;
+    max-width: 390px;
+    display: block;
+    margin: auto;
+}
+
+.mastery-text {
+    width: 55%;
+}
+
+.mastery-text h3 {
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.mastery-text p {
+    color: #424b57;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.small-button {
+    width: 130px;
+    text-align: center;
+    padding: 12px 15px;
+    background-color: #087cff;
+    border-radius: 25px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-block
+}
+
+
+@media screen and (max-width: 900px) {
+    .hero {
+        min-height: 485px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .main-img {
+        width: 440px;
+        height: 230px;
+    }
+
+    .mastery-content {
+        gap: 25px;
+    }
+
+    .mastery-text p {
+        font-size: 13px;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .navbar {
+        height: 60px;
+        padding: 0 20px;
+    }
+
+    .logo img {
+        width: 70px;
+    }
+
+    .hero {
+        min-height: 455px;
+    }
+
+    .hero-content {
+        padding: 48px 15px 0;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .hero-content p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .started-button {
+        width: 175px;
+        padding: 11px 15px;
+        font-size: 12px;
+    }
+
+    .main-img {
+        width: 100%;
+        max-width: 390px;
+        height: 205px;
+        margin-top: 28px;
+    }
+
+    .mastery {
+        padding-top: 38px;
+        padding-bottom: 50px;
+    }
+
+    .mastery h2 {
+        font-size: 18px;
+        margin-bottom: 25px;
+    }
+
+    .mastery-content {
+        display: block;
+    }
+
+    .mastery-image,
+    .mastery-text {
+        width: 100%;
+    }
+
+    .mastery-image img {
+        max-width: 290px;
+        margin-bottom: 20px;
+    }
+
+    .mastery-text h3 {
+        font-size: 19px;
+    }
+
+    .mastery-text p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .small-button {
+        width: 125px;
+    }
+}
+
+
+@media screen and (max-width: 360px) {
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .main-img {
+        height: 185px;
+    }
+
+    .mastery h2 {
+        font-size: 16px;
+    }
+}
